@@ -1,0 +1,23 @@
+.razorpay-btn-container {
+  display: flex;
+  justify-content: center; 
+  align-items: center;     
+  margin-top: 20px;
+}
+
+.razorpay-btn {
+  background-color: #16a34a; 
+  color: black;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+  transition: background-color 0.3s ease;
+}
+
+.razorpay-btn:hover {
+  background-color: #15803d; 
+}
